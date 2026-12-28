@@ -2,7 +2,7 @@
 
 Coursework paper written in English for the *General Topology* course (Double Degree in Mathematics & Telecommunications Engineering, Universitat Politècnica de València, UPV).
 
-**Authors:** Roberto Buendía Zamora & [Co-author's Full Name]
+**Authors:** Roberto Buendía Zamora & Adriana Miralles Aguarta
 
 ## Overview
 - Formal definitions and proofs for open balls, interior, and closure operators (including the diagonal).
